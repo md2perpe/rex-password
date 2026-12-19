@@ -77,3 +77,7 @@ python -m unittest discover tests
 ```
 
 The tests run `init.lua` in Lua 5.1 against a mock of the documented Rex API and the real `rexpass` command.
+
+## License
+
+[MIT](LICENSE)
